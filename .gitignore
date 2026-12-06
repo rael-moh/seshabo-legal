@@ -1,0 +1,10 @@
+.env
+.env.*
+*.bak
+*.log
+node_modules/
+.DS_Store
+.vscode/
+__pycache__/
+
+scripts/
